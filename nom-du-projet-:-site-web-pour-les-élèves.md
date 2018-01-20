@@ -1,0 +1,2 @@
+Welcome to the ET-APRES-LE-BAC- wiki!
+L' objectif de ce projet est de concevoir un site web pour les élèves sénégalais afin de mettre fin a leurs interrogations à savoir :Qu'est ce que je dois faire après le bac et quel métier dois-je exercer.Ce site va les montrer la compatibilité qui existe entre les séries et les filières des universités , et celle qui existe entre les filières et les métiers.
