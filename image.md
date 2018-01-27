@@ -1,1 +1,0 @@
-![alt](file:///C:/Users/root/Downloads/imgres%20(2).htm)
